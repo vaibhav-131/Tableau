@@ -1,0 +1,5 @@
+Using latitude and longitude data, I created a visualization to map sales performance across regions. 
+Sales values are represented through color intensity, allowing quick identification of high and low-performing areas.
+To add further context, segment data in percentage form has been inserted into the tooltip. This means that when hovering over a point, viewers can immediately see how each segment contributes to overall sales.
+By combining spatial analysis with interactive detail, the visualization provides both a broad overview and deeper insights, making it a practical tool for understanding performance distribution.
+
